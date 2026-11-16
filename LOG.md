@@ -56,3 +56,20 @@ Notes on what I asked the AI for and what changed. Newest entries at the bottom.
   the repo. Reflection still to write after the handover.
 - **Nov 8, sprite:** Card 4's ✦ became a pixel sigil sprite (`sigil` in `SPRITES`): a red
   triangle sigil inside a gold rune circle, in the same 12×12 style as the other cards.
+
+## Artifact 5: SECRET (in progress)
+
+**AI used:** Claude Code (desktop app), in Arthur's repo and for this card
+
+- **Asked for:** Card 5 filled in with our Moonshot: SECRET, the Pacific Northwest cyberpunk
+  CRPG, using what's in the project's README plan, and how I'm working with Arthur. No GitHub
+  link, since the repo is private.
+- **Got:** Card 5 is `"hatching"` with no link. Its summary covers the README plan (BG3-style
+  CRPG from a tabletop RPG, Steam + co-op, the setting and story, dice combat, Shitbox Rally
+  cars, the PSX look, our AI rules) and what runs so far. Arthur is in the Party panel with how
+  we split the work: his repo, plan and one-click PR/test/merge tools; my character creator
+  rework into Cyberpunk RED-style roles (decision 0006).
+- **Code change:** a `"hatching"` card now shows its `summary` (falls back to `idea`), so
+  card 5 can describe the work so far without a link.
+- **Still to do:** switch to `"done"` after the Dec 7 show and tell, add a link if there's a
+  public release page by then, and write the reflection.

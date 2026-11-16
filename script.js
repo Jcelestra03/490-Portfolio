@@ -83,13 +83,14 @@ const CARDS = [
   {
     number: 5,
     kind: "The Moonshot",
-    status: "idea",
-    title: "TODO: your idea",
-    idea: "Build something larger than anything you have built before, using the five weeks and the tools you now have. It should be big, and if it is the kind of thing people can use, it should be deployed where real users can reach it. You have five weeks, the tools you have spent a month learning, and a team if you want one. The Week 5 lecture on scaffolding a larger project is aimed at this artifact.",
+    status: "hatching",
+    icon: "bolt",
+    title: "SECRET (working title)",
+    summary: "A Pacific Northwest cyberpunk CRPG in the spirit of Baldur's Gate 3: a tabletop RPG turned into a video game, built in Godot 4 to release on Steam, with co-op whenever friends are in your Steam party. \"Secret\" is the working title, like a password or a key. The setting is anti-capitalist sci-fi grounded in real history and real places: corporations are run by wizards in high towers who can see everything, nomads pushed out by the corps fight back from outside the cities, and company towns and megastructures fill the skyline, with ideas about consciousness and a cyberspace where AIs look like objects. Fights are turn-based tabletop combat with dice you gamble on, non-lethal by default but punishing. The cars come from Shitbox Rally, set in the same universe, and the look is low-poly PSX / Metal Gear so a small team can make the assets and it runs at high frame rates. Running so far: an MGS2-style main menu, a block of Pioneer Square, Seattle rebuilt from OpenStreetMap and real elevation with about 250 people living routines and traffic, turn-based street and car fights, guns with real ballistics, a BG3-style inventory and hotbar, and a Cyberpunk RED-style character creator. It installs with a setup wizard and updates itself. Our AI rules: no AI art, AI-written text is marked as a placeholder until a person writes the real thing, and no AI creative decisions. The code is private, so there's no link yet.",
     link: "",
-    lastUpdated: "",
-    workedWith: [],
-    tags: [],
+    lastUpdated: "Nov 15, 2026",
+    workedWith: ["Arthur"],
+    tags: ["Godot 4", "GDScript", "Claude Code", "OpenStreetMap", "GitHub Actions", "Turn-based"],
     reflection: ""
   }
 ];
@@ -114,6 +115,11 @@ const COLLABORATORS = [
     description: "We built a Witch Hat Atelier-style desktop app where drawing a sigil opens a game, app, or website. Tiffany made sigil sharing between friends (.sigil files and copy-paste codes with safety checks) and the even text layout that keeps the Sigil Book readable at any window size, and she owns the recognizer and storage code. I built the overlay, hotkey, Sigil Book grimoire and its painted looks, the sigil editor, the tutorial and help, and the .exe.",
     link: "https://github.com/Jcelestra03/Desktop-Sigil-idea",
     linkText: "View repo"
+  },
+  {
+    name: "Arthur",
+    project: "Artifact 5: SECRET (working title)",
+    description: "Arthur owns the SECRET repo and wrote the game's plan: the setting, story, inspirations and our AI rules. He scaffolded it so a team can work in it at once: a short CLAUDE.md plus one doc per system, decision records so settled choices don't get re-argued, and one-click tools (Get Latest, Send My Work, Publish Update) that put each change on its own branch, open a pull request, run the headless tests and only merge into dev if they pass. Releases build a Windows installer and the game updates itself. He has built most of the game so far: the menu, the Seattle city block, cars, guns, the combat modes, inventory, demos and factions. I work in the same flow with my own Claude Code sessions, taking one system at a time so we don't step on each other: I took the character creator and reworked it into Cyberpunk RED-style roles (ten roles with abilities and monthly pay, a deeper lifepath, stats by point buy, template or dice, languages, and clothes and cyberware bought with your starting cash, where cyberware costs humanity). That change went in with its own decision record, and bugs and ideas go in the repo's Issues. The repo is private, so there's no link here."
   }
 ];
 
@@ -400,7 +406,8 @@ function renderTab(card) {
       hatching ? "Hatching! Still being built." : "Not built yet. This is still an egg."));
   }
 
-  const body = done ? card.summary : card.idea;
+  // a hatching card shows its summary (what's built so far) once it has one
+  const body = (done || hatching) && card.summary ? card.summary : card.idea;
   if (body) tab.appendChild(richParagraph(body));
 
   const info = el("dl", "info");
