@@ -57,7 +57,7 @@ Notes on what I asked the AI for and what changed. Newest entries at the bottom.
 - **Nov 8, sprite:** Card 4's ✦ became a pixel sigil sprite (`sigil` in `SPRITES`): a red
   triangle sigil inside a gold rune circle, in the same 12×12 style as the other cards.
 
-## Artifact 5: SECRET (in progress)
+## Artifact 5: SECRET
 
 **AI used:** Claude Code (desktop app), in Arthur's repo and for this card
 
@@ -73,3 +73,12 @@ Notes on what I asked the AI for and what changed. Newest entries at the bottom.
   card 5 can describe the work so far without a link.
 - **Still to do:** switch to `"done"` after the Dec 7 show and tell, add a link if there's a
   public release page by then, and write the reflection.
+- **Dec 13, done:** Card 5 is `"done"` and links to a new public project page,
+  [`secret/`](https://jcelestra03.github.io/490-Portfolio/secret/), since the code repo is
+  private and the public releases repo is still empty. The page covers the README plan, our AI
+  rules, what runs after six weeks (Seattle + Tacoma from OpenStreetMap, people, street and car
+  fights, four missions, the job board, saving), how Arthur's scaffold and one-click tools let us
+  work in parallel, and who did what. My parts: the RED-style character creator (decision 0006)
+  and the run map gameplay loop preview (decision 0014). No screenshots yet (none are committed
+  and Godot wasn't set up here), so it's text and CSS only. Arthur's Party entry now links the
+  page too. The reflection is a Claude draft from the repo history: edit it into my own words.

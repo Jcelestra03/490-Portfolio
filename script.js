@@ -83,15 +83,16 @@ const CARDS = [
   {
     number: 5,
     kind: "The Moonshot",
-    status: "hatching",
+    status: "done",
     icon: "bolt",
     title: "SECRET (working title)",
-    summary: "A Pacific Northwest cyberpunk CRPG in the spirit of Baldur's Gate 3: a tabletop RPG turned into a video game, built in Godot 4 to release on Steam, with co-op whenever friends are in your Steam party. \"Secret\" is the working title, like a password or a key. The setting is anti-capitalist sci-fi grounded in real history and real places: corporations are run by wizards in high towers who can see everything, nomads pushed out by the corps fight back from outside the cities, and company towns and megastructures fill the skyline, with ideas about consciousness and a cyberspace where AIs look like objects. Fights are turn-based tabletop combat with dice you gamble on, non-lethal by default but punishing. The cars come from Shitbox Rally, set in the same universe, and the look is low-poly PSX / Metal Gear so a small team can make the assets and it runs at high frame rates. Running so far: an MGS2-style main menu, a block of Pioneer Square, Seattle rebuilt from OpenStreetMap and real elevation with about 250 people living routines and traffic, turn-based street and car fights, guns with real ballistics, a BG3-style inventory and hotbar, and a Cyberpunk RED-style character creator. It installs with a setup wizard and updates itself. Our AI rules: no AI art, AI-written text is marked as a placeholder until a person writes the real thing, and no AI creative decisions. The code is private, so there's no link yet.",
-    link: "",
-    lastUpdated: "Nov 15, 2026",
+    summary: "A Pacific Northwest cyberpunk CRPG in the spirit of Baldur's Gate 3, built in Godot with Arthur: a tabletop RPG turned into a video game, aimed at Steam with co-op through your Steam party. Corporations are run by wizards in high towers, nomads pushed out by the corps fight back from outside the cities, and fights are turn-based dice combat, non-lethal by default but punishing. After six weeks it has Pioneer Square, Seattle and downtown Tacoma rebuilt from OpenStreetMap and real elevation, about 250 people living routines in a block, turn-based street and car fights, guns with real ballistics, 47 Shitbox Rally cars, four missions and a hospital to sneak through, fixers handing out jobs, saving, and a Cyberpunk RED-style character creator. My parts: reworking the character creator into RED-style roles, and a playable preview of the run map gameplay loop (four seats climb a fogged map of jobs, shops and encounters to a final heist, with hospital bills and debt). Our AI rules: no AI art, AI-written text is a placeholder, and no AI creative decisions. The code is private, so the project page is the public write-up.",
+    link: "./secret/",
+    linkText: "Project page",
+    lastUpdated: "Dec 13, 2026",
     workedWith: ["Arthur"],
     tags: ["Godot 4", "GDScript", "Claude Code", "OpenStreetMap", "GitHub Actions", "Turn-based"],
-    reflection: ""
+    reflection: "This was my first time joining a big codebase someone else scaffolded instead of starting my own. Arthur's setup paid off right away: a short CLAUDE.md, a status page and a one-line-per-file code map meant my Claude Code sessions found the character creator and menu code without reading a 3,900-file project, and one button branched, opened the pull request, ran the tests and merged only if they passed. Decision records mattered most. When I swapped the fantasy classes for Cyberpunk RED-style roles, decision 0006 told every later session why, so nobody undid it. The hard part was pace: Arthur merged several pull requests a day, so I learned to pull first, take one system at a time, and keep each change small enough to land the same day. Next I'd wire the run map into NEW GAME and get a first public build out."
   }
 ];
 
@@ -119,7 +120,9 @@ const COLLABORATORS = [
   {
     name: "Arthur",
     project: "Artifact 5: SECRET (working title)",
-    description: "Arthur owns the SECRET repo and wrote the game's plan: the setting, story, inspirations and our AI rules. He scaffolded it so a team can work in it at once: a short CLAUDE.md plus one doc per system, decision records so settled choices don't get re-argued, and one-click tools (Get Latest, Send My Work, Publish Update) that put each change on its own branch, open a pull request, run the headless tests and only merge into dev if they pass. Releases build a Windows installer and the game updates itself. He has built most of the game so far: the menu, the Seattle city block, cars, guns, the combat modes, inventory, demos and factions. I work in the same flow with my own Claude Code sessions, taking one system at a time so we don't step on each other: I took the character creator and reworked it into Cyberpunk RED-style roles (ten roles with abilities and monthly pay, a deeper lifepath, stats by point buy, template or dice, languages, and clothes and cyberware bought with your starting cash, where cyberware costs humanity). That change went in with its own decision record, and bugs and ideas go in the repo's Issues. The repo is private, so there's no link here."
+    description: "Arthur owns the SECRET repo and wrote the game's plan: the setting, story, inspirations and our AI rules. He scaffolded it so a team can work in it at once: a short CLAUDE.md plus one doc per system, decision records so settled choices don't get re-argued, and one-click tools (Get Latest, Send My Work, Publish Update) that put each change on its own branch, open a pull request, run the headless tests and only merge into dev if they pass. Releases build a Windows installer and the game updates itself. He built most of the game: the menu, the Seattle and Tacoma cities, people, cars, guns, combat, the missions and hospital, sound, saving and the job board. I work in the same flow with my own Claude Code sessions, taking one system at a time so we don't step on each other: I reworked the character creator into Cyberpunk RED-style roles (ten roles with abilities and monthly pay, a deeper lifepath, stats by point buy, template or dice, languages, and clothes and cyberware bought with your starting cash, where cyberware costs humanity), and built the run map gameplay loop as a playable preview plus menus that scroll. Each of those went in with its own decision record, and bugs and ideas go in the repo's Issues. The code is private, so the link is our project page.",
+    link: "./secret/",
+    linkText: "Project page"
   }
 ];
 
